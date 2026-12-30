@@ -45,9 +45,9 @@ const I18N = {
 
     // Pre-filled Messages (WhatsApp / SMS / Email)
     msg_adults_audit: "Hi Maxwell! I scanned your card and saw the Daily Life & Work AI website. I'd love to book the Free 15-Minute AI Audit / Intro Call to see how AI can save me time on the computer.",
-    msg_adults_book: "Hi Maxwell! I'd like to book a 1-on-1 AI session ($50 Zoom / or ask about in-person rates) to help me automate my daily computer tasks.",
+    msg_adults_book: "Hi Maxwell! I'd love to schedule the Free 15-Minute AI Intro Call and ask about pricing for a 1-on-1 session to help automate my daily computer tasks.",
     msg_youth_audit: "Hey Maxwell! I checked out your Students & Career Starters AI website. I'd love to do the Free 15-Minute AI Intro Call to talk about building games/apps and leveling up my study tools!",
-    msg_youth_book: "Hey Maxwell! I want to book a 1-on-1 session ($50 Zoom / or ask about in-person) to learn how to build my own games, apps, and AI study workflows.",
+    msg_youth_book: "Hey Maxwell! I'd love to do the Free 15-Minute AI Intro Call and ask about pricing for a 1-on-1 session to build my own games, apps, and AI study workflows!",
     msg_gateway_audit: "Hi Maxwell! I found your AI Classes website and would love to schedule the Free 15-Minute AI Intro Call.",
     email_subject: "1-on-1 AI Classes / Free 15-Min Intro Call",
 
@@ -71,29 +71,24 @@ const I18N = {
     exp3_title: "Plain Language, Zero Tech Ego",
     exp3_desc: "Great engineers make complex tools feel effortless. Every class is 100% tailored to your pace, your computer/phone, and your real daily life.",
 
-    // Shared Pricing & 20% Social Share Discount Section
-    price_eyebrow: "SIMPLE, TRANSPARENT PRICING • RISK-FREE INTRO",
-    price_heading: "Start With a Free 15-Minute AI Audit—Then Learn 1-on-1 at Your Pace",
-    price_sub: "No subscriptions or confusing packages. Book a single personalized session whenever you need it.",
-    audit_card_badge: "STEP 1 • 100% FREE",
+    // Shared Free 15-Min Intro Call, Custom Pricing & 20% Social Share Discount Section
+    price_eyebrow: "FREE 15-MINUTE INTRO • FLEXIBLE CUSTOM PRICING",
+    price_heading: "Start With a Free 15-Minute AI Intro Call",
+    price_sub: "No subscriptions or confusing packages. Let's talk through your goals first—pricing depends on the task and complexity.",
+    audit_card_badge: "100% FREE • 15 MINUTES",
     audit_card_title: "Free 15-Minute AI Audit / Intro Call",
     audit_card_desc: "Not sure what AI can actually do for you? Tell me what eats up your week (or what you want to build), and in 15 minutes we'll map out a custom game plan—completely free.",
     audit_bullet1: "Zero pressure—see if my teaching style clicks with you first",
     audit_bullet2: "Find out the exact 2–3 AI tools worth using (and which ones to ignore)",
-    audit_bullet3: "Fastest response via WhatsApp (or SMS text)",
+    audit_bullet3: "1-on-1 via Zoom or In-Person locally • Fastest response via WhatsApp (or SMS text)",
     audit_card_btn: "Message on WhatsApp for Free 15-Min Call",
 
-    session_card_badge: "1-ON-1 PERSONALIZED CLASS",
-    session_card_title: "Live 1-on-1 Coaching Session",
-    session_price_regular: "$50 USD",
-    session_price_discount_badge: "$40 USD with 20% Social Share Discount!",
-    session_format_zoom: "1-on-1 Online via Zoom (Fastest to schedule & lowest rate: $50 USD)",
-    session_format_inperson: "In-Person Local Session available at a slightly higher rate (ask on WhatsApp!)",
-    session_bullet_custom: "We share screens and set everything up live on your own tasks, files, or project",
-    session_bullet_discount: "20% OFF ($40 USD) if you feel like you learned a lot and share my site on social media after the session (and if possible, show off what you learned to do or built)!",
-    session_card_btn: "Book a 1-on-1 Session on WhatsApp",
+    pricing_contact_badge: "Contact me for pricing",
+    pricing_info_title: "💬 1-on-1 Session Pricing — Contact Me for Pricing",
+    pricing_cap_pill: "$20–$50 USD / half hour",
+    pricing_info_desc: "Pricing depends on the task and complexity, ranging from <strong>$20 to a ceiling of $50 USD per half hour</strong>. We'll go over your goals and agree on an exact rate during your free 15-minute intro call (Zoom is fastest to schedule; in-person local sessions also available).",
 
-    share_box_title: "🎁 Love Your Session? Share & Get 20% Off ($40 USD)",
+    share_box_title: "🎁 Love Your Session? Share & Get 20% Off",
     share_box_desc: "If you finish our class feeling like you learned a ton, share this website on your social media or group chats—and if possible, share the cool thing you learned to do or built—to get 20% off your session!",
     share_btn_native: "Share Page",
     share_btn_wa: "Share on WhatsApp",
@@ -222,7 +217,7 @@ const I18N = {
     // ========================================================================
     gate_eyebrow: "MAXWELL MONTES DIAZ • 1-ON-1 PRACTICAL AI COACHING",
     gate_title: "Real-World AI Coaching—Tailored to Your Goals & Daily Life",
-    gate_sub: "Choose your track below. Both include a Free 15-Minute AI Intro Call, 1-on-1 Zoom or In-Person coaching, and a 20% discount when you share on social media.",
+    gate_sub: "Choose your track below. Both start with a Free 15-Minute AI Intro Call, offer 1-on-1 Zoom or In-Person coaching (contact me for pricing), and include a 20% discount when you share on social media.",
     gate_adults_badge: "EDITION 1 • FOR BUSY PEOPLE, WORK & EVERYDAY LIFE",
     gate_adults_title: "Spend Less Time at the Computer. More Time Living.",
     gate_adults_desc: "Learn to hand off writing, email & file management, spreadsheets, voice-first tasks, and simple software creation to AI—explained in plain, jargon-free language.",
@@ -232,7 +227,7 @@ const I18N = {
     gate_youth_desc: "Crush homework & deep research, build custom 24/7 study tools, design standout presentations, and create your own real video games & apps.",
     gate_youth_btn: "Explore Students & Career Starters Edition →",
 
-    hero_pill_price: "$50 USD ($40 w/ Share Discount)",
+    hero_pill_price: "Contact Me for Pricing",
     hero_pill_format: "1-on-1 Zoom or In-Person",
     hero_pill_free: "Free 15-Min Intro Call",
 
@@ -258,9 +253,9 @@ const I18N = {
 
     // Pre-filled Messages (WhatsApp / SMS / Email)
     msg_adults_audit: "¡Hola Maxwell! Escaneé tu tarjeta y vi la página de IA para la Vida Diaria y el Trabajo. Me encantaría agendar la Llamada Intro gratuita de 15 minutos para ver cómo la IA me puede ahorrar tiempo frente a la computadora.",
-    msg_adults_book: "¡Hola Maxwell! Me gustaría reservar una clase 1-a-1 de IA ($500 MXN por Zoom / o preguntar por sesión presencial) para automatizar mis tareas del día a día.",
+    msg_adults_book: "¡Hola Maxwell! Me gustaría agendar la Llamada Intro gratuita de 15 minutos y preguntarte precios para una clase 1-a-1 de IA para mis tareas del día a día.",
     msg_youth_audit: "¡Hola Maxwell! Vi tu página de IA para Estudiantes y Creadores. ¡Me gustaría agendar la Llamada Intro gratuita de 15 minutos para platicar sobre cómo crear videojuegos/apps y mejorar mis herramientas de estudio!",
-    msg_youth_book: "¡Hola Maxwell! Quiero reservar una clase 1-a-1 ($500 MXN por Zoom / o presencial) para aprender a crear mis propios videojuegos, apps y herramientas de estudio con IA.",
+    msg_youth_book: "¡Hola Maxwell! Quiero agendar la Llamada Intro gratuita de 15 minutos y preguntar precios para una clase 1-a-1 para crear videojuegos, apps y herramientas de estudio con IA.",
     msg_gateway_audit: "¡Hola Maxwell! Vi tu sitio web de clases de IA y me gustaría agendar la Llamada Intro gratuita de 15 minutos.",
     email_subject: "Clases 1-a-1 de IA / Llamada Intro de 15 Min Gratis",
 
@@ -284,29 +279,24 @@ const I18N = {
     exp3_title: "Explicado en Tu Idioma, Cero Tecnicismos",
     exp3_desc: "Un buen ingeniero hace que la tecnología compleja se sienta sencilla. Cada clase se adapta 100% a tu ritmo, tu teléfono/computadora y tu vida diaria.",
 
-    // Shared Pricing & 20% Social Share Discount Section
-    price_eyebrow: "PRECIOS CLAROS Y ACCESIBLES • INTRO SIN COSTO",
-    price_heading: "Empieza con una Auditoría de IA de 15 Minutos Gratis—Y Aprende 1-a-1 a Tu Ritmo",
-    price_sub: "Sin suscripciones ni paquetes complicados. Toma una sesión personalizada cuando la necesites.",
-    audit_card_badge: "PASO 1 • 100% GRATIS",
+    // Shared Free 15-Min Intro Call, Custom Pricing & 20% Social Share Discount Section
+    price_eyebrow: "INTRO DE 15 MIN GRATIS • PRECIOS A TU MEDIDA",
+    price_heading: "Empieza con una Llamada Intro de IA de 15 Minutos Gratis",
+    price_sub: "Sin suscripciones ni paquetes complicados. Primero platicamos sobre tus metas—el precio depende de la tarea y la complejidad.",
+    audit_card_badge: "100% GRATIS • 15 MINUTOS",
     audit_card_title: "Auditoría / Llamada Intro de IA de 15 Min Gratis",
     audit_card_desc: "¿No estás seguro de qué puede hacer la IA por ti? Platícame qué tareas te quitan tiempo (o qué quieres crear) y en 15 minutos armamos un plan a tu medida, totalmente gratis.",
     audit_bullet1: "Cero compromiso: conoce mi forma de enseñar antes de decidir",
     audit_bullet2: "Descubre exactamente las 2 o 3 herramientas que sí valen la pena para ti",
-    audit_bullet3: "Respuesta rápida por WhatsApp (o mensaje de texto SMS)",
+    audit_bullet3: "Sesiones 1-a-1 por Zoom o presenciales • Respuesta rápida por WhatsApp (o SMS)",
     audit_card_btn: "Mandar WhatsApp para mis 15 Min Gratis",
 
-    session_card_badge: "CLASE 1-A-1 PERSONALIZADA",
-    session_card_title: "Sesión Práctica 1-a-1 en Vivo",
-    session_price_regular: "$500 MXN",
-    session_price_discount_badge: "¡$400 MXN con 20% de Descuento al Compartir!",
-    session_format_zoom: "1-a-1 en línea por Zoom (La opción más rápida y económica: $500 pesos)",
-    session_format_inperson: "Sesión Presencial disponible por una tarifa ligeramente mayor (¡pregunta por WhatsApp!)",
-    session_bullet_custom: "Compartimos pantalla y configuramos todo en vivo con tus propios archivos, correos o proyecto",
-    session_bullet_discount: "¡20% DE DESCUENTO ($400 pesos) si sientes que aprendiste mucho y compartes mi página en tus redes sociales después de la sesión (y si es posible, muestras lo que aprendiste a hacer)!",
-    session_card_btn: "Reservar Clase 1-a-1 por WhatsApp",
+    pricing_contact_badge: "Contáctame para cotizar",
+    pricing_info_title: "💬 Sesiones 1-a-1 — Contáctame para Cotizar",
+    pricing_cap_pill: "$200–$500 MXN / media hora",
+    pricing_info_desc: "El precio depende de la tarea y la complejidad, con tarifas desde <strong>$200 hasta un tope máximo de $500 MXN por media hora</strong>. Definiremos la tarifa exacta juntos en tu llamada intro gratuita de 15 minutos (por Zoom es más rápido agendar; también hay sesiones presenciales).",
 
-    share_box_title: "🎁 ¿Aprendiste Mucho? Comparte y Obtén 20% de Descuento ($400 MXN)",
+    share_box_title: "🎁 ¿Aprendiste Mucho? Comparte y Obtén 20% de Descuento",
     share_box_desc: "Si al terminar tu clase sientes que aprendiste muchísimo, comparte este sitio en tus redes sociales—y si te es posible, comparte también lo que aprendiste a hacer o creaste—para recibir un 20% de descuento en tu sesión.",
     share_btn_native: "Compartir Página",
     share_btn_wa: "Compartir en WhatsApp",
@@ -435,7 +425,7 @@ const I18N = {
     // ========================================================================
     gate_eyebrow: "MAXWELL MONTES DIAZ • CLASES 1-A-1 DE IA PRÁCTICA",
     gate_title: "Clases Prácticas de IA—Adaptadas a Tus Metas y Día a Día",
-    gate_sub: "Elige tu edición abajo. Ambas incluyen una Llamada Intro de 15 Minutos Gratis, clases 1-a-1 por Zoom o Presenciales y 20% de descuento al compartir en redes sociales.",
+    gate_sub: "Elige tu edición abajo. Ambas comienzan con una Llamada Intro de 15 Minutos Gratis, ofrecen clases 1-a-1 por Zoom o Presenciales (contáctame para cotizar) y 20% de descuento al compartir en redes sociales.",
     gate_adults_badge: "EDICIÓN 1 • PARA PERSONAS OCUPADAS, TRABAJO Y VIDA DIARIA",
     gate_adults_title: "Pasa Menos Tiempo en la Computadora. Y Más Tiempo Viviendo.",
     gate_adults_desc: "Aprende a delegarle a la IA tu redacción, el orden de correos y archivos, tablas de gastos, tareas por voz y creación de programas simples—explicado paso a paso y sin tecnicismos.",
@@ -445,7 +435,7 @@ const I18N = {
     gate_youth_desc: "Domina tareas e investigaciones, crea herramientas de estudio personalizadas 24/7, diseña presentaciones increíbles y programa tus propios videojuegos y apps.",
     gate_youth_btn: "Ver Edición Estudiantes y Creadores →",
 
-    hero_pill_price: "$500 MXN ($400 al Compartir)",
+    hero_pill_price: "Contáctame para Cotizar",
     hero_pill_format: "1-a-1 por Zoom o Presencial",
     hero_pill_free: "15 Min Intro Gratis",
 
@@ -951,7 +941,7 @@ function initQrModal() {
     const baseUrl =
       window.location.protocol.startsWith("http")
         ? window.location.href.split("?")[0].replace(/\/index\.html$/, "/").replace(/\/?$/, "/")
-        : "https://mascaz.github.io/AI-Lessons-Website/";
+        : "https://maxwell-ai-lessons.vercel.app/";
 
     const adultsUrl = new URL("adults/", baseUrl).href;
     const youthUrl = new URL("youth/", baseUrl).href;
